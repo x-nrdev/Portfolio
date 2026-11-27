@@ -9,22 +9,22 @@ import type { lang } from "@src/types";
 
 const lang: lang = "en";
 const description =
-    "I'm Nelson Rojas, a frontend developer specializing in building modern and optimized software solutions.";
+  "I'm Nelson Rojas, a frontend developer specializing in building modern and optimized software solutions.";
 ---
 
 <Layout
-    title="Nelson Rojas - Frontend Developer"
-    lang="en"
-    metaDescription={description}
+  title="Nelson Rojas - Frontend Developer"
+  lang="en"
+  metaDescription={description}
 >
-    <div class="lg:grid grid-cols-2 gap-x-10 relative">
-        <Header lang={lang} />
-        <Main lang={lang} />
-        <div
-            class="hidden lg:hidden max-lg:block md:flex md:items-end md:gap-x-12 justify-between"
-        >
-            <Skills class:list={["max-md:mb-section-gap"]} />
-            <Footer lang={lang} class:list={["content-visibility-auto"]} />
-        </div>
+  <div class="lg:grid grid-cols-2 gap-x-10 relative">
+    <Header lang={lang} />
+    <Main lang={lang} />
+    <div
+      class="hidden lg:hidden max-lg:block md:flex md:items-end md:gap-x-12 justify-between"
+    >
+      <Skills lang={lang} class:list={["max-md:mb-section-gap"]} />
+      <Footer lang={lang} class:list={["content-visibility-auto"]} />
     </div>
+  </div>
 </Layout>
