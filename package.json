@@ -2,6 +2,9 @@
   "name": "nelson-rojas-portfolio",
   "type": "module",
   "version": "2.0.0",
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "dev": "astro dev --open",
     "test": "npx playwright test",
